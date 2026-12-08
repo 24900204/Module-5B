@@ -18,26 +18,26 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 
 ## 💻 Program
 
+Add code here
 ```
 import pandas as pd
 
-a=eval(input())
-b=eval(input())
-df1=pd.DataFrame(a)
-df2=pd.DataFrame(b)
-print("Original DataFrames:")
-print(df1)
-print("-------------------------------------")
-print(df2)
-print()
-con=pd.concat([df1,df2])
-print("Join the said two dataframes along rows:")
+student_data1 = { 'student_id': ['S1', 'S2', 'S3', 'S4'], 'name': ['Alice', 'Bob', 'Charlie', 'David'], 'marks': [85, 90, 95, 80] }
 
-print(con)
+student_data2 = { 'student_id': ['S5', 'S6'], 'name': ['Eva', 'Frank'], 'marks': [88, 92] }
+
+df1 = pd.DataFrame(student_data1) 
+df2 = pd.DataFrame(student_data2)
+
+combined_df = pd.concat([df1, df2], axis=0)
+
+print(combined_df)
 ```
+
 ## Output
-<img width="1155" height="528" alt="image" src="https://github.com/user-attachments/assets/4d51a84b-6bfb-4595-a7f3-9db9d7eb8264" />
+
+<img width="1647" height="657" alt="image" src="https://github.com/user-attachments/assets/85ddbee9-7b58-49a6-a460-4a245955a744" />
+
 
 ## Result
-The program successfully combines the two DataFrames row-wise and displays the result.
-
+Thus To write a Python program using Pandas to join two DataFrames along rows (row-wise concatenation) and assign all data to a new DataFrame. Hence the code has been executed successfully.
