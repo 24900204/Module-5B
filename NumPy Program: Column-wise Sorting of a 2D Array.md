@@ -12,18 +12,27 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 5. **Display Output**: Print the original array and the column-wise sorted array.
 
 ## 🧾 Program
+Add code here
 ```
 import numpy as np
-arr=np.array(eval(input()))
-print("Given array")
-print(arr)
-print()
-print(np.sort(arr,axis=0))
+rows = int(input("Enter number of rows: ")) 
+cols = int(input("Enter number of columns: "))
+
+print(f"Enter {rows * cols} elements row-wise (separated by space):") 
+elements = list(map(int, input().split()))
+
+original_array = np.array(elements).reshape(rows, cols)
+
+sorted_array = np.sort(original_array, axis=0)
+
+print("\nOriginal Array:\n", original_array) 
+print("\nColumn-wise Sorted Array:\n", sorted_array)
 
 ```
-## Output
-<img width="934" height="390" alt="image" src="https://github.com/user-attachments/assets/dd0a6253-2ead-4f61-916b-abcd5e56bde6" />
 
+## Output
+<img width="1715" height="585" alt="image" src="https://github.com/user-attachments/assets/9acfc430-0ec7-495b-a482-69b05399af43" />
 
 ## Result
-The program executed successfully, sorting the elements of the array column-wise in ascending order. The original array and the sorted array were both displayed.
+Thus To write a NumPy program that sorts the elements in each column of a given 2D array in ascending order. Hence the code has been executed successfully.
+
